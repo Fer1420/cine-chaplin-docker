@@ -125,3 +125,8 @@ El rol se maneja desde la tabla `usuarios`.
 ## ✅ Autor
 
 Proyecto realizado como trabajo académico – **Cine Chaplin** 🎞️
+Integrantes del grupo:
+Camila Correa
+Jhon Marquez
+Angel Araujo
+Fernando Morales
